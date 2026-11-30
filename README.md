@@ -10,16 +10,16 @@
 
 ## Порядок модулей
 
-Курс начинается с расширенного введения в Python и продолжается организацией данных, планированием эксперимента, анализом измерений, моделированием, машинным обучением и переходом к производственному процессу. Номера ниже обозначают порядок материалов, а не распределение академических часов.
+Курс начинается с расширенного введения в Python и продолжается организацией данных, планированием эксперимента, машинным обучением, анализом измерений, моделированием и переходом к производственному процессу. Номера ниже обозначают порядок материалов, а не распределение академических часов.
 
 | № | Модуль | Содержание |
 |---|---|---|
 | 1 | Python для научных данных | [Основы, функции, модули и окружения, NumPy, Matplotlib и Seaborn](python_basics/README.md) |
 | 2 | Экспериментальные данные и воспроизводимость | [Единица наблюдения, tidy-таблицы, метаданные, notebook и Git](experimental_data/05-reproducibility.md) |
 | 3 | Планирование эксперимента и оптимизация | [Факторные планы и оптимизация](experimental_design/06-design_and_optimization.md), затем [случайные эффекты и блоки](experimental_design/07-random_effects_and_blocks.md) |
-| 4 | Спектры, экспериментальные кривые и изображения | [Кривые](experimental_analysis/08-spectra_and_curves.md), затем [изображения](experimental_analysis/09-image_analysis.md) |
-| 5 | Научное и стохастическое моделирование | [Механистические модели, параметры, Монте-Карло, диффузия и проверка моделей](modeling/10-scientific_and_stochastic_modeling.md); [практикум о переносе наночастиц и высыхании SiO₂](modeling/10-nanoparticle-modeling.md) |
-| 6 | Машинное обучение для исследовательских данных | [Постановка задачи и проверка](machine_learning/11-ml-problem_and_validation.md), затем [линейные и ансамблевые методы, нейронная сеть, выбор опыта и управление во времени](machine_learning/12-ml-methods_and_experiment.md) |
+| 4 | Машинное обучение для исследовательских данных | [Постановка задачи и проверка](machine_learning/08-ml-problem_and_validation.md), затем [линейные и ансамблевые методы, нейронная сеть, выбор опыта и управление во времени](machine_learning/09-ml-methods_and_experiment.md) |
+| 5 | Спектры, экспериментальные кривые и изображения | [Кривые](experimental_analysis/10-spectra_and_curves.md), затем [изображения](experimental_analysis/11-image_analysis.md) |
+| 6 | Научное и стохастическое моделирование | [Механистические модели, параметры, Монте-Карло, диффузия и проверка моделей](modeling/12-scientific_and_stochastic_modeling.md); [практикум о переносе наночастиц и высыхании SiO₂](modeling/12-nanoparticle-modeling.md) |
 | 7 | От лаборатории к производству | [Масштабирование, данные партий, мониторинг и цифровой двойник](production/README.md) |
 | 8 | Итоговый проект | Исследовательский проект по собственной теме или близкому учебному набору с независимой проверкой результата |
 
@@ -34,15 +34,15 @@
 | 5 | Экспериментальные данные и воспроизводимость | [Организация данных и научного проекта](experimental_data/05-reproducibility.md) | [PPTX, 44 слайда](slides/05-reproducibility.pptx) |
 | 6 | Планирование эксперимента и оптимизация | [Факторные планы, поверхности отклика, смеси и ограничения](experimental_design/06-design_and_optimization.md) | [PPTX](slides/06-design_and_optimization.pptx) · [Эталонный PDF](slides/06-design_and_optimization.pdf) (30 слайдов) |
 | 7 | Случайные эффекты и блочные планы | [Мощность, MixedLM, вложенность и блокирование](experimental_design/07-random_effects_and_blocks.md) | [PPTX](slides/07-random_effects_and_blocks.pptx) · [Эталонный PDF](slides/07-random_effects_and_blocks.pdf) (43 слайда) |
-| 8 | Спектры и экспериментальные кривые | [Фон, сглаживание, пики, кривые и QC](experimental_analysis/08-spectra_and_curves.md) | [PPTX](slides/08-spectra_and_curves.pptx) · [Эталонный PDF](slides/08-spectra_and_curves.pdf) (28 слайдов) |
-| 9 | Количественный анализ изображений | [Калибровка, сегментация, признаки и устойчивость](experimental_analysis/09-image_analysis.md) | [PPTX](slides/09-image_analysis.pptx) · [Эталонный PDF](slides/09-image_analysis.pdf) (28 слайдов) |
-| 10 | Научное и стохастическое моделирование | [ОДУ, аппроксимация, идентифицируемость и случайные процессы](modeling/10-scientific_and_stochastic_modeling.md) | [PPTX](slides/10-scientific_and_stochastic_modeling.pptx) · [Эталонный PDF](slides/10-scientific_and_stochastic_modeling.pdf) (38 слайдов) |
-| 11 | Машинное обучение: задача, данные и проверка прогноза | [Контракт прогноза, вложенность, разбиение по кампаниям, baseline, метрики и утечки](machine_learning/11-ml-problem_and_validation.md) | [PPTX](slides/11-ml_problem_and_validation.pptx) · [Эталонный PDF](slides/11-ml_problem_and_validation.pdf) (40 слайдов) |
-| 12 | Машинное обучение: методы и следующий эксперимент | [Ridge, PLS, лес, бустинг, нейросеть, реальные наборы pH и log D, активный выбор и RL](machine_learning/12-ml-methods_and_experiment.md) | [PPTX](slides/12-ml_methods_and_experiment.pptx) · [Эталонный PDF](slides/12-ml_methods_and_experiment.pdf) (40 слайдов) |
+| 8 | Машинное обучение: задача, данные и проверка прогноза | [Контракт прогноза, вложенность, разбиение по кампаниям, baseline, метрики и утечки](machine_learning/08-ml-problem_and_validation.md) | [PPTX](slides/08-ml_problem_and_validation.pptx) · [Эталонный PDF](slides/08-ml_problem_and_validation.pdf) (28 слайдов) |
+| 9 | Машинное обучение: методы и следующий эксперимент | [Ridge, PLS, лес, бустинг, нейросеть, реальные наборы pH и log D, активный выбор и RL](machine_learning/09-ml-methods_and_experiment.md) | [PPTX](slides/09-ml_methods_and_experiment.pptx) · [Эталонный PDF](slides/09-ml_methods_and_experiment.pdf) (28 слайдов) |
+| 10 | Спектры и экспериментальные кривые | [Фон, сглаживание, пики, кривые и QC](experimental_analysis/10-spectra_and_curves.md) | [PPTX](slides/10-spectra_and_curves.pptx) · [Эталонный PDF](slides/10-spectra_and_curves.pdf) (28 слайдов) |
+| 11 | Количественный анализ изображений | [Калибровка, сегментация, признаки и устойчивость](experimental_analysis/11-image_analysis.md) | [PPTX](slides/11-image_analysis.pptx) · [Эталонный PDF](slides/11-image_analysis.pdf) (28 слайдов) |
+| 12 | Научное и стохастическое моделирование | [ОДУ, аппроксимация, идентифицируемость и случайные процессы](modeling/12-scientific_and_stochastic_modeling.md) | [PPTX](slides/12-scientific_and_stochastic_modeling.pptx) · [Эталонный PDF](slides/12-scientific_and_stochastic_modeling.pdf) (38 слайдов) |
 | 13 | Масштабирование и данные партий | [Конспект](production/13-scaling_and_process_data.md) | [PPTX](slides/13-scaling_and_process_data.pptx) · [Эталонный PDF](slides/13-scaling_and_process_data.pdf) (40 слайдов) |
 | 14 | Мониторинг, цифровой двойник и следующий опыт | [Конспект](production/14-monitoring_and_digital_twin.md) · [учебные данные](production/data/14-pilot_batches.csv) · [код примера](production/examples/lecture14.py) | [PPTX](slides/14-monitoring_and_digital_twin.pptx) · [Эталонный PDF](slides/14-monitoring_and_digital_twin.pdf) (40 слайдов) |
 
-Темы лекций 1–2 собраны в одном [конспекте основ Python](python_basics/01-basics_and_types.md). Между функциями и NumPy изучается [дополнение о модулях, PyPI и виртуальных окружениях](python_basics/modules_pypi_venv.md). Все презентации собраны в [каталоге slides](slides/README.md). В таблице указан учебный порядок, независимо от номера домашнего задания.
+Темы лекций 1–2 собраны в одном [конспекте основ Python](python_basics/01-basics_and_types.md). Между функциями и NumPy изучается [дополнение о модулях, PyPI и виртуальных окружениях](python_basics/modules_pypi_venv.md). Все презентации собраны в [каталоге slides](slides/README.md). Машинное обучение изучается сразу после планирования экспериментов. Прежние лекции 11 и 12 получили номера 8 и 9; прежние лекции 8–10 перенумерованы в 10–12. Имена презентаций, конспектов и заданий согласованы с этим порядком.
 
 ## Дополнительные справочники
 
@@ -58,7 +58,7 @@
 | ИИ на этапах исследования и производства | [Применения и проверка ИИ](reference/ai_in_nanoscience.md) | Микроскопия, спектры, поиск режима, суррогаты, мониторинг и генеративный помощник; границы доказательства |
 | Данные партий и мониторинг | [Временные ряды и модель процесса](reference/production_data_practice.md) | Ключи, время доступности, QC, контроль процесса и цифровой двойник |
 
-К лекции 10 подготовлены два исполняемых примера: [перенос Au, Fe₃O₄ и SiO₂](modeling/10-nanoparticle-transport.ipynb) и [упорядочение SiO₂ при высыхании](modeling/10-silica-drying.ipynb). Параметры примеров заданы как учебные сценарии, а не как измерения конкретных партий.
+К лекции 12 подготовлены два исполняемых примера: [перенос Au, Fe₃O₄ и SiO₂](modeling/12-nanoparticle-transport.ipynb) и [упорядочение SiO₂ при высыхании](modeling/12-silica-drying.ipynb). Параметры примеров заданы как учебные сценарии, а не как измерения конкретных партий.
 
 ## Практика
 
@@ -72,11 +72,11 @@
 | 5 | [Данные и воспроизводимость](experimental_data/05-homework.md) | [Реология](experimental_analysis/data/rheology/README.md), [ПЭМ](experimental_analysis/data/tem_magnetite/README.md), паспорт [STA](datasets/sta_iron_oxides/README.md) или дифрактограмм |
 | 6 | [Факторные планы и оптимизация](experimental_design/06-homework.md) | Аудит плана [исторических серий](projects/regression_cases/assignment.md) или план STA |
 | 7 | [Блоки и случайные эффекты](experimental_design/07-homework.md) | План повторов для реологии, ПЭМ, STA или [дифрактограмм](datasets/xrd_fe_silica/README.md) |
-| 8 | [Спектры и экспериментальные кривые](experimental_analysis/08-homework.md) | [Кривые вязкости](experimental_analysis/data/rheology/README.md), отдельный практикум [DSC/TG](experimental_analysis/08-sta-homework.md) либо [XRD](experimental_analysis/08-xrd-homework.md) |
-| 9 | [Количественный анализ изображений](experimental_analysis/09-homework.md) | [Пять микрофотографий](experimental_analysis/09-microscopy-homework.md); отдельная ветка по [готовым ПЭМ-измерениям](experimental_analysis/09-tem-homework.md) |
-| 10 | [Научное и стохастическое моделирование](modeling/10-homework.md) | [Перенос наночастиц и высыхание SiO₂](modeling/10-nanoparticle-homework.md), [кинетическая модель STA](modeling/10-sta-modeling.md) или модель кривой вязкости |
-| 11 | [Постановка задачи машинного обучения и проверка](machine_learning/11-homework.md) | Паспорт прогноза на [исторических сериях](projects/regression_cases/assignment.md) |
-| 12 | [Выбор метода и следующего эксперимента](machine_learning/12-homework.md) | Реальный исследовательский трек либо [практикум по регрессии](projects/regression_cases/assignment.md) |
+| 8 | [Постановка задачи машинного обучения и проверка](machine_learning/08-homework.md) | Паспорт прогноза на [исторических сериях](projects/regression_cases/assignment.md) |
+| 9 | [Выбор метода и следующего эксперимента](machine_learning/09-homework.md) | Реальный исследовательский трек либо [практикум по регрессии](projects/regression_cases/assignment.md) |
+| 10 | [Спектры и экспериментальные кривые](experimental_analysis/10-homework.md) | [Кривые вязкости](experimental_analysis/data/rheology/README.md), отдельный практикум [DSC/TG](experimental_analysis/10-sta-homework.md) либо [XRD](experimental_analysis/10-xrd-homework.md) |
+| 11 | [Количественный анализ изображений](experimental_analysis/11-homework.md) | [Пять микрофотографий](experimental_analysis/11-microscopy-homework.md); отдельная ветка по [готовым ПЭМ-измерениям](experimental_analysis/11-tem-homework.md) |
+| 12 | [Научное и стохастическое моделирование](modeling/12-homework.md) | [Перенос наночастиц и высыхание SiO₂](modeling/12-nanoparticle-homework.md), [кинетическая модель STA](modeling/12-sta-modeling.md) или модель кривой вязкости |
 | 13 | [Масштабирование и данные партий](production/13-homework.md) | Проект переноса термообработки |
 | 14 | [Мониторинг, цифровой двойник и пилот](production/14-homework.md) | [Учебные данные партий](production/data/14-pilot_batches.csv) и продолжение STA |
 
