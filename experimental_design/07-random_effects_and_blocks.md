@@ -1,6 +1,6 @@
 # Лекция 7. Случайные эффекты и блочные планы
 
-Модуль 3. Предыдущая тема: [планирование эксперимента и оптимизация](06-design_and_optimization.md). Следующая: [машинное обучение: задача, данные и проверка прогноза](../machine_learning/08-ml-problem_and_validation.md).
+Модуль 3. Предыдущая тема: [планирование эксперимента и оптимизация](06-design_and_optimization.md). Следующая: [основы машинного обучения и обобщение](../slides/08-ml_fundamentals.pptx).
 
 [Презентация (PPTX)](../slides/07-random_effects_and_blocks.pptx) · [Эталонный PDF](../slides/07-random_effects_and_blocks.pdf) · 43 слайда · [Материалы и источники](../SOURCES.md).
 

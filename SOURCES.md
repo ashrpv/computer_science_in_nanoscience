@@ -6,7 +6,7 @@
 
 ## Сопоставление файлов
 
-| Порядок | Презентация | Слайдов | Конспект |
+| Порядок | Презентация | Слайдов | Учебные материалы |
 |---|---|---:|---|
 | 1 | [01-python_basics.pptx](slides/01-python_basics.pptx) | 37 | [Конспект](python_basics/01-basics_and_types.md): основы языка и управление потоком |
 | 2 | [02-data_structures.pptx](slides/02-data_structures.pptx) | 42 | [Конспект](python_basics/01-basics_and_types.md): структуры данных и включения |
@@ -15,26 +15,26 @@
 | 5 | [05-reproducibility.pptx](slides/05-reproducibility.pptx) | 44 | [Конспект](experimental_data/05-reproducibility.md) |
 | 6 | [06-design_and_optimization.pptx](slides/06-design_and_optimization.pptx) · [PDF](slides/06-design_and_optimization.pdf) | 30 | [Конспект](experimental_design/06-design_and_optimization.md) |
 | 7 | [07-random_effects_and_blocks.pptx](slides/07-random_effects_and_blocks.pptx) · [PDF](slides/07-random_effects_and_blocks.pdf) | 43 | [Конспект](experimental_design/07-random_effects_and_blocks.md) |
-| 8 | [08-ml_problem_and_validation.pptx](slides/08-ml_problem_and_validation.pptx) · [Эталонный PDF](slides/08-ml_problem_and_validation.pdf) | 28 | [Конспект](machine_learning/08-ml-problem_and_validation.md) |
-| 9 | [09-ml_methods_and_experiment.pptx](slides/09-ml_methods_and_experiment.pptx) · [Эталонный PDF](slides/09-ml_methods_and_experiment.pdf) | 28 | [Конспект](machine_learning/09-ml-methods_and_experiment.md) |
-| 10 | [10-spectra_and_curves.pptx](slides/10-spectra_and_curves.pptx) · [Эталонный PDF](slides/10-spectra_and_curves.pdf) | 28 | [Конспект](experimental_analysis/10-spectra_and_curves.md) |
-| 11 | [11-image_analysis.pptx](slides/11-image_analysis.pptx) · [Эталонный PDF](slides/11-image_analysis.pdf) | 28 | [Конспект](experimental_analysis/11-image_analysis.md) |
+| 8 | [08-ml_fundamentals.pptx](slides/08-ml_fundamentals.pptx) · [Эталонный PDF](slides/08-ml_fundamentals.pdf) | 35 | [Практикум по проверке прогноза](machine_learning/08-ml-problem_and_validation.md) |
+| 9 | [09-ml_models_and_algorithms.pptx](slides/09-ml_models_and_algorithms.pptx) · [Эталонный PDF](slides/09-ml_models_and_algorithms.pdf) | 35 | [Прикладной разбор выбора модели и эксперимента](machine_learning/09-ml-methods_and_experiment.md) |
+| 10 | [10-spectra_and_curves.pptx](slides/10-spectra_and_curves.pptx) · [Эталонный PDF](slides/10-spectra_and_curves.pdf) | 35 | [Конспект](experimental_analysis/10-spectra_and_curves.md) · [Демонстрация XRD и реологии](experimental_analysis/10-spectra_and_curves_demo.ipynb) |
+| 11 | [11-image_analysis.pptx](slides/11-image_analysis.pptx) · [Эталонный PDF](slides/11-image_analysis.pdf) | 35 | [Конспект](experimental_analysis/11-image_analysis.md) · [Демонстрация сегментации и измерения частиц](experimental_analysis/11-image_analysis_demo.ipynb) |
 | 12 | [12-scientific_and_stochastic_modeling.pptx](slides/12-scientific_and_stochastic_modeling.pptx) · [Эталонный PDF](slides/12-scientific_and_stochastic_modeling.pdf) | 38 | [Конспект](modeling/12-scientific_and_stochastic_modeling.md) |
 | 13 | [13-scaling_and_process_data.pptx](slides/13-scaling_and_process_data.pptx) · [Эталонный PDF](slides/13-scaling_and_process_data.pdf) | 40 | [Конспект](production/13-scaling_and_process_data.md) |
 | 14 | [14-monitoring_and_digital_twin.pptx](slides/14-monitoring_and_digital_twin.pptx) · [Эталонный PDF](slides/14-monitoring_and_digital_twin.pdf) | 40 | [Конспект](production/14-monitoring_and_digital_twin.md) |
 
 ## Темы конспектов и слайдов
 
-| Лекция | Слайды источника | Разделы конспекта |
+| Лекция | Слайды | Темы |
 |---|---|---|
 | 4 | 2–17; 18–31; 32–38 | Массивы и вычисления; Matplotlib; Seaborn и практика |
 | 5 | 2–11; 12–25; 26–30; 31–38; 39–44 | Дизайн и независимость; схема и импорт; метаданные; notebook и Git; FAIR, ELN/LIMS и проект |
 | 6 | 2–7; 8–15; 16–21; 22–30 | Надёжность; факторные планы; поверхности отклика; смеси, ограничения и оптимизация |
 | 7 | 2–13; 14–27; 28–36; 37–43 | Мощность; случайные эффекты и EMS; вложенность; блочные планы |
-| 8 | 2–6; 7–14; 15–20; 21–26; 27–28 | Единица прогноза и повторы; групповые складки и восемь внешних прогнозов; метрики и неопределённость; классификация и цена решения; код и практикум |
-| 9 | 2–7; 8–13; 14–18; 19–22; 23–28 | Ridge/Lasso и PLS; деревья и ансамбли; область применимости, кластеры и реальный аудит pH; нейросеть и log D; UCB/EI, опубликованный синтез Ag, блочный опыт и RL |
-| 10 | 2–5; 6–12; 13–20; 21–28 | Калибровка; предобработка; признаки; кривые, серия и QC |
-| 11 | 2–6; 7–15; 16–23; 24–28 | Калибровка и выборка; сегментация; измерения; устойчивость и серия |
+| 8 | 2–5, 6–13, 14–19, 20–25, 26–35 | Задача и признаки, функция потерь и градиентный спуск, переобучение и регуляризация, проверка и утечки, метрики и границы переноса |
+| 9 | 2–7, 8–10, 11–21, 22–25, 26–35 | Линейные модели, kNN и SVM, деревья и ансамбли, нейросети, PCA и кластеризация, выбор следующего наблюдения и семейства моделей |
+| 10 | 2–6, 7–14, 15–24, 25–35 | Признак и калибровка, фон и сглаживание, пики и чувствительность XRD, кинетика и реология, проверка переноса на новые образцы |
+| 11 | 2–8, 9–18, 19–28, 29–35 | Масштаб и отбор полей, маска и разделение частиц, измерения и сверка с ручной разметкой, устойчивость и перенос на новые поля |
 | 12 | 2–8; 9–11; 12–23; 24–33; 34–38 | Постановка; ОДУ; оценка параметров; случайные процессы; исследование и проверка модели |
 | 13 | 2–12; 13–24; 25–35; 36–40 | Геометрия, тепло и смешение; иерархия и временные данные; контрасты и пилот; практика и выводы |
 | 14 | 2–21; 22–31; 32–37; 38–40 | Мониторинг и расследование сигнала; модель состояния и цифровой двойник; следующий допустимый опыт; практика |
@@ -77,6 +77,6 @@
 
 В лекции о воспроизводимости также использованы понятия и библиографические ориентиры из слайдов 43–44: Lazic et al. (2018), NASEM (2019), Wickham (2014), Wilson et al. (2017), Wilkinson et al. (2016), W3C PROV (2013), руководства BIPM и Eurachem. Они не подменяют первичные протоколы конкретного исследования.
 
-## Воспроизведение таблиц машинного обучения
+## Код к прикладным конспектам по машинному обучению
 
-[Лекция 8](machine_learning/examples/lecture08.py) сохраняет исходные отсчёты, партии, состав складок и все внешние прогнозы. [Лекция 9](machine_learning/examples/lecture09.py) воспроизводит численные примеры методов и необязательный аудит CSV pH-recognition с проверкой контрольной суммы. Генерируемые данные явно обозначены как искусственные. Фактические свойства опубликованного pH CSV и протокол синтеза Ag описаны в [конспекте 9](machine_learning/09-ml-methods_and_experiment.md).
+[Пример проверки прогноза](machine_learning/examples/lecture08.py) сохраняет исходные отсчёты, партии, состав складок и все внешние прогнозы. [Пример сравнения методов](machine_learning/examples/lecture09.py) воспроизводит численные примеры методов и необязательный аудит CSV pH-recognition с проверкой контрольной суммы. Генерируемые данные явно обозначены как искусственные. Фактические свойства опубликованного pH CSV и протокол синтеза Ag описаны в [конспекте 9](machine_learning/09-ml-methods_and_experiment.md).
