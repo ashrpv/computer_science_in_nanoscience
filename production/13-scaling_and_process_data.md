@@ -311,4 +311,4 @@ plt.show()
 - [NIST/SEMATECH e-Handbook: Selecting and scaling process variables](https://www.itl.nist.gov/div898/handbook/pri/section3/pri32.htm) — факторы, отклики и границы пилотного плана.
 - [Scale-up of Continuous and Semibatch Precipitation Processes](https://pubs.acs.org/doi/10.1021/ie990431u) — пределы переноса по одному глобальному параметру.
 - [pandas: DataFrame.merge](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html) и [merge_asof](https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html) — проверки кратности и привязка к событию.
-- Связанные материалы курса: [экспериментальные данные](../experimental_data/05-reproducibility.md), [случайные эффекты](../experimental_design/07-random_effects_and_blocks.md), [научное моделирование](../modeling/10-scientific_and_stochastic_modeling.md).
+- Связанные материалы курса: [экспериментальные данные](../experimental_data/05-reproducibility.md), [случайные эффекты](../experimental_design/07-random_effects_and_blocks.md), [научное моделирование](../modeling/12-scientific_and_stochastic_modeling.md).
